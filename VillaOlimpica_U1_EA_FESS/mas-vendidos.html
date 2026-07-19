@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Villa Olímpica - Más Vendidos</title>
+
+    <!-- Fuentes de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet" />
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGACIÓN  -->
+    <header class="navbar">
+    <div class="container">
+        <!-- Logo con imagen y texto -->
+        <div class="logo-container">
+            <img src="img/Logomini_VillaOlimpica.png" alt="Villa Olímpica" class="logo-img" />
+            <span class="logo-text">Villa<span>Olímpica</span></span>
+        </div>
+
+        <!-- Menú de navegación -->
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Inicio</a></li>
+            <li><a href="#">Artículos</a></li>
+            <li><a href="#">Promociones</a></li>
+            <li><a href="mas-vendidos.html">Más vendidos</a></li>
+            <li><a href="#">Facturación</a></li>
+            <li><a href="#">Sucursales</a></li>
+        </ul>
+
+        <!-- Carrito de compras -->
+        <a href="#" class="cart-link">🛒 Carrito</a>
+    </div>
+</header>
+
+    <!-- MÁS VENDIDOS -->
+    <main>
+        <section class="mas-vendidos">
+            <div class="container">
+                <h2>Más Vendidos</h2>
+                <p class="subtitle">Los artículos más populares entre nuestros clientes esta temporada</p>
+
+                <div class="product-grid">
+                    <!-- Artículo 1 -->
+                    <div class="product-card">
+                        <img src="img/ImagenTenisNikeAir.jpg" alt="Nike Air Zoom" />
+                        <h3>Nike Air Zoom</h3>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <div class="price">$1,899</div>
+                        <p class="description">El favorito de millones de corredores. Con amortiguación Nike Air y suela de goma duradera, ideal para entrenamiento diario y competencias.</p>
+                        <button class="btn-add" data-producto="Nike Air Zoom">Agregar</button>
+                    </div>
+
+
+                    <!-- Artículo 2 -->
+                    <div class="product-card">
+                        <img src="img/ImagenRaquetaTenis.jpg" alt="Raqueta Wilson Blade 98 v8" />
+                        <h3>Raqueta Wilson Blade 98 v8</h3>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <div class="price">$2,499</div>
+                        <p class="description">Raqueta de tenis de alta competencia con marco de grafito braided. Potencia y control excepcionales para jugadores avanzados.</p>
+                        <button class="btn-add" data-producto="Raqueta Wilson Blade 98 v8">Agregar</button>
+                    </div>
+
+
+
+
+                    <!-- Artículo 3 -->
+                    <div class="product-card">
+                        <img src="img/ImagenBalonAdidas.jpg" alt="Balón Adidas Champions League" />
+                        <h3>Balón Adidas Champions League</h3>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <div class="price">$649</div>
+                        <p class="description">Balón oficial de la UEFA Champions League. Tecnología Thermobonded para mayor precisión y vuelo estable en cualquier superficie.</p>
+                        <button class="btn-add" data-producto="Balón Adidas Champions League">Agregar</button>
+                    </div>
+
+
+                    <!-- Artículo 4 -->
+                    <div class="product-card">
+                        <img src="img/ImagenGogles.jpg" alt="Goggles Speedo Futura Biofuse" />
+                        <h3>Goggles Speedo Futura Biofuse</h3>
+                        <div class="stars">⭐⭐⭐⭐</div>
+                        <div class="price">$899</div>
+                        <p class="description">Goggles de natación con sello de silicona suave antifugas. Lentes con protección UV y tratamiento antivaho para rendimiento óptimo.</p>
+                        <button class="btn-add" data-producto="Goggles Speedo Futura Biofuse">Agregar</button>
+                    </div>
+
+
+                    <!-- Artículo 5 -->
+                    <div class="product-card">
+                        <img src="img/ImagenBalonBasquet.jpg" alt="Baloncesto Spalding NBA Official" />
+                        <h3>Baloncesto Spalding NBA Official</h3>
+                        <div class="stars">⭐⭐⭐⭐</div>
+                        <div class="price">$899</div>
+                        <p class="description">Balón oficial de la NBA fabricado en cuero genuino de primera calidad. Grip superior y rebote consistente para juego profesional.</p>
+                        <button class="btn-add" data-producto="Baloncesto Spalding NBA Official">Agregar</button>
+                    </div>
+
+
+
+                    <!-- Artículo 6 -->
+                    <div class="product-card">
+                        <img src="img/ImagenTenisAdidas.jpg" alt="Adidas Ultraboost" />
+                        <h3>Adidas Ultraboost</h3>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <div class="price">$2,199</div>
+                        <p class="description">Máxima energía de retorno con tecnología Boost. Upper Primeknit adaptable y suela Continental para agarre en superficies mojadas.</p>
+                        <button class="btn-add" data-producto="Adidas Ultraboost">Agregar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--  FOOTER  -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Columna 1 - Domicilio y teléfono -->
+                <div>
+                    <h4>ENCUÉNTRANOS</h4>
+                    <p>Av. Maratón 2024, Col. Deportiva<br />Morelia, Michoacán, C.P. 55100</p>
+                    <p>+52 (443) 3800-2024</p>
+                </div>
+
+
+                <!-- Columna 2 - Copyright y correo -->
+                <div>
+                    <h4>LEGAL & CONTACTO</h4>
+                    <p>2024 Villa Olímpica S.A. de C.V.<br />Todos los derechos reservados.</p>
+                    <p><a href="mailto:contacto@villaolimpica.mx">contacto@villaolimpica.mx</a></p>
+                </div>
+
+
+                <!-- Columna 3 - Redes sociales -->
+                <div>
+                    <h4>SÍGUENOS</h4>
+                    <div class="social-icons">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                    <p style="margin-top: 12px;">@VillaOlimpicaMX</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Villa Olímpica - Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
